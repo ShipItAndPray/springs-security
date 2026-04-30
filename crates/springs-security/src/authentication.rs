@@ -8,7 +8,7 @@ use base64::engine::general_purpose::STANDARD as B64;
 use base64::Engine;
 use tower::{Layer, Service};
 
-use crate::credentials::Authentication;
+use crate::principal::Authentication;
 use crate::error::{SecurityError, SecurityResult};
 
 #[derive(Debug, Clone)]

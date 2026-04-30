@@ -6,7 +6,7 @@ use jsonwebtoken::{decode, encode, DecodingKey, EncodingKey, Header, Validation}
 use serde::{Deserialize, Serialize};
 
 use crate::authentication::{AuthenticationProvider, AuthenticationRequest};
-use crate::credentials::Authentication;
+use crate::principal::Authentication;
 use crate::error::{SecurityError, SecurityResult};
 
 #[derive(Clone, Debug)]

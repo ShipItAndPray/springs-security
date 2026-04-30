@@ -5,7 +5,7 @@ use axum::body::Body;
 use axum::http::{Request, Response};
 use tower::{Layer, Service};
 
-use crate::credentials::Authentication;
+use crate::principal::Authentication;
 use crate::error::SecurityError;
 use crate::pattern::AntPathMatcher;
 

@@ -8,7 +8,7 @@ mod authorization;
 mod builder;
 mod chain;
 mod cors;
-mod credentials;
+mod principal;
 mod csrf;
 mod error;
 mod jwt;
@@ -23,7 +23,7 @@ pub use authorization::{AuthorizationFilter, AuthorizationLayer, AuthorityRule, 
 pub use builder::{SecurityConfig, SecurityConfigBuilder};
 pub use chain::SecurityFilterChain;
 pub use cors::CorsConfig;
-pub use credentials::Authentication;
+pub use principal::Authentication;
 pub use csrf::{CsrfConfig, CsrfLayer};
 pub use error::{SecurityError, SecurityResult};
 pub use jwt::{JwtAuthenticationProvider, JwtConfig, JwtIssuer};
